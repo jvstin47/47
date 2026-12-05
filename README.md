@@ -2,7 +2,7 @@
 
 > *High-performance systems at the convergence of stochastic simulation, autonomous edge AI, and tactile digital mechanics.*
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-jvstin47.github.io-10b981?style=for-the-badge&logo=github)](https://jvstin47.github.io/)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-jvstin47.github.io%2F47-10b981?style=for-the-badge&logo=github)](https://jvstin47.github.io/47/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Tests: Passing](https://img.shields.io/badge/Tests-5%2F5%20Passing-34d399?style=for-the-badge)](test-suite.js)
 
@@ -99,7 +99,7 @@ python3 -m http.server 8000
 
 ## Connect
 
-* **Portfolio:** [jvstin47.github.io](https://jvstin47.github.io/)
+* **Portfolio:** [jvstin47.github.io/47](https://jvstin47.github.io/47/)
 * **Email:** [jvstin47@gmail.com](mailto:jvstin47@gmail.com)
 * **LinkedIn:** [linkedin.com/in/jvstin47](https://www.linkedin.com/in/jvstin47/)
 * **GitHub:** [github.com/jvstin47](https://github.com/jvstin47)
