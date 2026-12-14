@@ -313,8 +313,8 @@
             <span class="deck-tag">Video Editing</span>
             <span class="deck-tag">Ad Production</span>
           </div>
-          <a href="#experience" class="deck-link">
-            <span>See Workshops &amp; Media</span>
+          <a href="https://www.instagram.com/jvstin.studio/" target="_blank" rel="noopener noreferrer" class="deck-link">
+            <span>View Studio Reels (@jvstin.studio)</span>
             <svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6h10M7 2l4 4-4 4"/></svg>
           </a>
         </div>
@@ -1037,25 +1037,29 @@
           </button>
         </div>
 
-        <!-- Direct Contact Form (Formspree) -->
-        <form class="contact-form" action="https://formspree.io/f/xzzbnrkw" method="POST">
+        <!-- Direct Contact Form (Mailto Compose — Zero Broken Endpoints) -->
+        <form class="contact-form" id="direct-contact-form" onsubmit="event.preventDefault(); var n=this.name.value.trim(), e=this.email.value.trim(), m=this.message.value.trim(); var sub=encodeURIComponent('Portfolio Inquiry from ' + n); var body=encodeURIComponent('Name: ' + n + '\nEmail: ' + e + '\n\n' + m); window.location.href='mailto:jvstin47@gmail.com?subject=' + sub + '&body=' + body; var btn=this.querySelector('.cf-submit span'); if(btn){btn.textContent='Opening Email App... ✓'; setTimeout(function(){btn.textContent='Send Direct Message →';},3000);}">
           <div class="cf-row">
             <input type="text" name="name" class="cf-input" placeholder="Your name" required autocomplete="name">
             <input type="email" name="email" class="cf-input" placeholder="Your email" required autocomplete="email">
           </div>
-          <textarea name="message" class="cf-textarea" placeholder="Project inquiry, role opportunity, or technical discussion..." rows="4" required></textarea>
+          <textarea name="message" class="cf-textarea" placeholder="Project inquiry, startup role, or creative collaboration..." rows="4" required></textarea>
           <button type="submit" class="btn btn-primary cf-submit">
             <span>Send Direct Message →</span>
           </button>
         </form>
 
         <div class="social-links">
-          <a href="https://github.com/jvstin47" target="_blank" class="social-link">
+          <a href="https://github.com/jvstin47" target="_blank" rel="noopener noreferrer" class="social-link">
             <div class="social-left"><span class="social-platform">GitHub</span><span>@jvstin47</span></div>
             <span class="social-arrow">↗</span>
           </a>
-          <a href="https://www.linkedin.com/in/jvstin47/" target="_blank" class="social-link">
+          <a href="https://www.linkedin.com/in/jvstin47/" target="_blank" rel="noopener noreferrer" class="social-link">
             <div class="social-left"><span class="social-platform">LinkedIn</span><span>Justin Joe Mathew</span></div>
+            <span class="social-arrow">↗</span>
+          </a>
+          <a href="https://www.instagram.com/jvstin.studio/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <div class="social-left"><span class="social-platform">Studio IG</span><span>@jvstin.studio (Reels &amp; Media)</span></div>
             <span class="social-arrow">↗</span>
           </a>
           <a href="Justin_Mathew_Resume.pdf" target="_blank" class="social-link">
@@ -1069,17 +1073,17 @@
         <div class="availability-card">
           <div class="avail-status">
             <div class="avail-dot"></div>
-            <span class="avail-label">Available for Roles &amp; High-Impact Work</span>
+            <span class="avail-label">Open to Startup Internships &amp; Roles</span>
           </div>
-          <h3 class="avail-title">Engineering Engagement</h3>
+          <h3 class="avail-title">How I Can Help</h3>
           <p class="avail-body">
-            2nd-year B.Tech CSE student at Amal Jyothi College of Engineering (passing out in 2029), ready to contribute to engineering internships, technical teams, and high-impact systems.
+            2nd-year B.Tech CSE student at Amal Jyothi College of Engineering (Class of 2029), ready to contribute across web development, design, and creative media.
           </p>
           <div class="avail-items">
-            <div class="avail-item">Software Engineer Internships &amp; Roles</div>
-            <div class="avail-item">Full-Stack &amp; AI Systems Engineering</div>
-            <div class="avail-item">Mobile &amp; Offline-First Systems (Android)</div>
-            <div class="avail-item">0→1 Rapid Prototyping &amp; Architecture</div>
+            <div class="avail-item">Web Development &amp; Responsive UI (HTML/CSS)</div>
+            <div class="avail-item">UI/UX &amp; Graphic Design (Figma &amp; Canva)</div>
+            <div class="avail-item">Video Editing, Ads &amp; Reels (@jvstin.studio)</div>
+            <div class="avail-item">On-Camera Presenting &amp; Rapid Prototyping</div>
           </div>
           <br />
           <a class="btn btn-primary" href="mailto:jvstin47@gmail.com" style="width:100%;justify-content:center;margin-top:4px;">
@@ -1116,6 +1120,7 @@
       <nav class="footer-nav" aria-label="Connect links">
         <a href="https://github.com/jvstin47" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/jvstin47/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/jvstin.studio/" target="_blank" rel="noopener noreferrer">Studio IG ↗</a>
         <a href="Justin_Mathew_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF) ↗</a>
         <a href="mailto:jvstin47@gmail.com">jvstin47@gmail.com</a>
       </nav>
