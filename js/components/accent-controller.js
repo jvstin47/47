@@ -19,10 +19,10 @@
 
   const PRESETS = [
     { id: 'emerald', name: 'Emerald', hex: '#10b981' },
+    { id: 'obsidian', name: 'Black',  hex: '#111827' },
     { id: 'cyan',    name: 'Cyan',    hex: '#06b6d4' },
     { id: 'cobalt',  name: 'Cobalt',  hex: '#3b82f6' },
     { id: 'violet',  name: 'Violet',  hex: '#8b5cf6' },
-    { id: 'amber',   name: 'Amber',   hex: '#f59e0b' },
     { id: 'crimson', name: 'Crimson', hex: '#f43f5e' }
   ];
 
@@ -103,7 +103,7 @@
       const primary = ensureLightModeContrast(mixRgb(base, black, 0.18));
       const hi = mixRgb(primary, black, 0.22);
       const dim = mixRgb(primary, black, 0.42);
-      const glacier = ensureLightModeContrast(mixRgb(base, { r: 15, g: 118, b: 110 }, 0.2));
+      const glacier = ensureLightModeContrast(mixRgb(base, black, 0.10));
       const sprout = ensureLightModeContrast(mixRgb(base, black, 0.12));
 
       return {

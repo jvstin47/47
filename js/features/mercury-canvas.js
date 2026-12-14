@@ -155,11 +155,12 @@
           ctx.lineWidth = bridgeWidth * 2;
           ctx.lineCap = 'round';
 
+          const accentRgb = (getComputedStyle(document.documentElement).getPropertyValue('--accent-rgb') || '16, 185, 129').trim();
           const isLight = document.body.classList.contains('light');
           if (isLight) {
-            ctx.strokeStyle = `rgba(180, 205, 190, ${0.45 * factor})`;
+            ctx.strokeStyle = `rgba(${accentRgb}, ${0.22 * factor})`;
           } else {
-            ctx.strokeStyle = `rgba(16, 185, 129, ${0.30 * factor})`;
+            ctx.strokeStyle = `rgba(${accentRgb}, ${0.30 * factor})`;
           }
           ctx.stroke();
           ctx.restore();
@@ -170,6 +171,7 @@
     function drawMercuryDroplet(b) {
       ctx.save();
       const isLight = document.body.classList.contains('light');
+      const accentRgb = (getComputedStyle(document.documentElement).getPropertyValue('--accent-rgb') || '16, 185, 129').trim();
 
       // Specular liquid gradient
       const grad = ctx.createRadialGradient(
@@ -183,17 +185,17 @@
 
       if (isLight) {
         grad.addColorStop(0, 'rgba(255, 255, 255, 0.95)');
-        grad.addColorStop(0.35, 'rgba(220, 235, 226, 0.85)');
-        grad.addColorStop(0.75, 'rgba(175, 205, 188, 0.75)');
-        grad.addColorStop(1, 'rgba(130, 165, 145, 0.60)');
-        ctx.shadowColor = 'rgba(16, 185, 129, 0.18)';
+        grad.addColorStop(0.35, 'rgba(229, 234, 231, 0.82)');
+        grad.addColorStop(0.75, `rgba(${accentRgb}, 0.24)`);
+        grad.addColorStop(1, `rgba(${accentRgb}, 0.36)`);
+        ctx.shadowColor = `rgba(${accentRgb}, 0.16)`;
         ctx.shadowBlur = 10;
       } else {
         grad.addColorStop(0, 'rgba(240, 253, 244, 0.90)');
-        grad.addColorStop(0.35, 'rgba(52, 211, 153, 0.65)');
-        grad.addColorStop(0.80, 'rgba(16, 185, 129, 0.35)');
-        grad.addColorStop(1, 'rgba(5, 150, 105, 0.15)');
-        ctx.shadowColor = 'rgba(16, 185, 129, 0.45)';
+        grad.addColorStop(0.35, `rgba(${accentRgb}, 0.60)`);
+        grad.addColorStop(0.80, `rgba(${accentRgb}, 0.35)`);
+        grad.addColorStop(1, `rgba(${accentRgb}, 0.15)`);
+        ctx.shadowColor = `rgba(${accentRgb}, 0.45)`;
         ctx.shadowBlur = 12;
       }
 
