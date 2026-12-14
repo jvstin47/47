@@ -211,144 +211,149 @@
         </div>
       </div>
 
-      <!-- Interactive Engineering Systems Showcase Deck -->
+      <!-- Interactive What I Do Deck -->
       <div class="hero-systems-deck anim anim-4" id="hero-systems-deck">
         <div class="deck-header">
           <div class="deck-header-left">
             <span class="deck-beacon"></span>
-            <span class="deck-title">CORE DISCIPLINES</span>
+            <span class="deck-title">WHAT I DO</span>
           </div>
           <div class="deck-header-right">
-            <span class="deck-status-chip">INTERACTIVE</span>
+            <span class="deck-status-chip">WEB · DESIGN · MEDIA</span>
           </div>
         </div>
 
-        <!-- Discipline Tabs -->
-        <div class="deck-tabs" role="tablist" aria-label="Engineering Disciplines">
+        <!-- Tabs -->
+        <div class="deck-tabs" role="tablist" aria-label="Core Focus Areas">
           <button class="deck-tab active" data-tab="sim" role="tab" aria-selected="true">
             <span class="deck-tab-index">01</span>
-            <span class="deck-tab-name">Simulations</span>
+            <span class="deck-tab-name">Web &amp; UI</span>
           </button>
           <button class="deck-tab" data-tab="ai" role="tab" aria-selected="false">
             <span class="deck-tab-index">02</span>
-            <span class="deck-tab-name">Edge AI</span>
+            <span class="deck-tab-name">Design &amp; Video</span>
           </button>
           <button class="deck-tab" data-tab="sys" role="tab" aria-selected="false">
             <span class="deck-tab-index">03</span>
-            <span class="deck-tab-name">Full-Stack</span>
+            <span class="deck-tab-name">Experience</span>
           </button>
         </div>
 
-        <!-- Tab 1: Monte Carlo Simulation -->
+        <!-- Tab 1: Web & UI -->
         <div class="deck-panel active" id="deck-panel-sim" role="tabpanel">
           <div class="deck-project-meta">
-            <span class="deck-project-badge">SIMULATION ENGINE</span>
-            <span class="deck-project-metric">&lt; 1.2s / 10k RUNS</span>
+            <span class="deck-project-badge">FRONTEND &amp; LAYOUT</span>
+            <span class="deck-project-metric">HTML · CSS · JS</span>
           </div>
-          <h3 class="deck-project-title">Vectorized Monte Carlo F1 Strategy Engine</h3>
+          <h3 class="deck-project-title">Responsive Websites &amp; Interactive UI</h3>
           <p class="deck-project-desc">
-            High-throughput probabilistic modeling engine simulating pit strategies, tire degradation curves, and safety-car stochastic events across 10,000 parallel iterations.
+            Clean, mobile-friendly websites built with HTML5, CSS3, and modern web tools, deployed on GitHub Pages and Vercel.
           </p>
-          <div class="deck-live-control">
-            <div class="deck-control-header">
-              <span class="deck-control-label">Monte Carlo Iterations</span>
-              <span class="deck-control-val" id="mc-slider-val">10,000 runs</span>
+          <div class="deck-spec-grid">
+            <div class="deck-spec-item">
+              <span class="deck-spec-key">Core Stack</span>
+              <span class="deck-spec-val">HTML5 · CSS3 · C · Python</span>
             </div>
-            <input type="range" class="deck-slider" id="mc-iter-slider" min="1000" max="50000" step="1000" value="10000" aria-label="Monte Carlo iterations">
-            <div class="deck-control-metrics">
-              <span>Latency: <strong id="mc-calc-time">14.2ms</strong></span>
-              <span>Memory: <strong id="mc-calc-mem">4.8 MB</strong></span>
-              <span>Convergence: <strong id="mc-calc-acc">99.8%</strong></span>
+            <div class="deck-spec-item">
+              <span class="deck-spec-key">UI &amp; Themes</span>
+              <span class="deck-spec-val">Light / Dark · Mobile First</span>
+            </div>
+            <div class="deck-spec-item">
+              <span class="deck-spec-key">Studio Work</span>
+              <span class="deck-spec-val">NEXIGEN STUDIOS</span>
+            </div>
+            <div class="deck-spec-item">
+              <span class="deck-spec-key">Deployment</span>
+              <span class="deck-spec-val">Vercel &amp; GitHub Pages</span>
             </div>
           </div>
           <div class="deck-tags">
-            <span class="deck-tag">Python</span>
-            <span class="deck-tag">NumPy Vectorization</span>
-            <span class="deck-tag">SIMD / AVX2</span>
-            <span class="deck-tag">Stochastic Models</span>
+            <span class="deck-tag">HTML5</span>
+            <span class="deck-tag">CSS3</span>
+            <span class="deck-tag">Responsive UI</span>
+            <span class="deck-tag">Git / GitHub</span>
           </div>
-          <a href="#p1" class="deck-link">
-            <span>View F1 Simulation Architecture</span>
+          <a href="#projects" class="deck-link">
+            <span>View Featured Websites</span>
             <svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6h10M7 2l4 4-4 4"/></svg>
           </a>
         </div>
 
-        <!-- Tab 2: Edge AI & Robotics -->
+        <!-- Tab 2: Design & Video -->
         <div class="deck-panel" id="deck-panel-ai" role="tabpanel" style="display:none;">
           <div class="deck-project-meta">
-            <span class="deck-project-badge">ROBOTICS &amp; EMBEDDED</span>
-            <span class="deck-project-metric">&lt; 20ms INFERENCE</span>
+            <span class="deck-project-badge">CREATIVE &amp; MEDIA</span>
+            <span class="deck-project-metric">2+ YEARS EXP</span>
           </div>
-          <h3 class="deck-project-title">Autonomous Search &amp; Rescue Drone (SIH 2026 Proposal)</h3>
+          <h3 class="deck-project-title">UI Design, Video Editing &amp; Ad Creation</h3>
           <p class="deck-project-desc">
-            Disaster-zone autonomous UAV systems proposal and edge architecture. Evaluates dual-compute separation of flight control and edge inference with off-grid LoRa P2P telemetry.
+            Designing posters, brand visuals, and short-form video ads for our Students' Council, college clubs, and studio projects.
           </p>
           <div class="deck-spec-grid">
             <div class="deck-spec-item">
-              <span class="deck-spec-key">Hardware Architecture</span>
-              <span class="deck-spec-val">Dual Compute (FC + Edge)</span>
+              <span class="deck-spec-key">Design Tools</span>
+              <span class="deck-spec-val">Figma · Canva</span>
             </div>
             <div class="deck-spec-item">
-              <span class="deck-spec-key">Inference Budget</span>
-              <span class="deck-spec-val">&lt; 20ms target latency</span>
+              <span class="deck-spec-key">Video Suite</span>
+              <span class="deck-spec-val">DaVinci Resolve · Kdenlive</span>
+            </div>
+            <div class="deck-spec-item">
+              <span class="deck-spec-key">Content</span>
+              <span class="deck-spec-val">Reels, Ads &amp; Promo Edits</span>
             </div>
             <div class="deck-spec-item">
               <span class="deck-spec-key">Communication</span>
-              <span class="deck-spec-val">LoRa 915 MHz P2P Mesh</span>
-            </div>
-            <div class="deck-spec-item">
-              <span class="deck-spec-key">Environment</span>
-              <span class="deck-spec-val">GPS-Denied SAR</span>
+              <span class="deck-spec-val">On-Camera &amp; Stage</span>
             </div>
           </div>
           <div class="deck-tags">
-            <span class="deck-tag">Systems Proposal</span>
-            <span class="deck-tag">Arduino Uno Q</span>
-            <span class="deck-tag">LoRa P2P</span>
-            <span class="deck-tag">Edge AI</span>
+            <span class="deck-tag">Figma</span>
+            <span class="deck-tag">Canva</span>
+            <span class="deck-tag">Video Editing</span>
+            <span class="deck-tag">Ad Production</span>
           </div>
-          <a href="#p8" class="deck-link">
-            <span>View SAR Drone Proposal</span>
+          <a href="#experience" class="deck-link">
+            <span>See Workshops &amp; Media</span>
             <svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6h10M7 2l4 4-4 4"/></svg>
           </a>
         </div>
 
-        <!-- Tab 3: Full-Stack Platforms -->
+        <!-- Tab 3: Experience -->
         <div class="deck-panel" id="deck-panel-sys" role="tabpanel" style="display:none;">
           <div class="deck-project-meta">
-            <span class="deck-project-badge">FULL-STACK PLATFORM</span>
-            <span class="deck-project-metric">60 FPS · 0-DRIFT</span>
+            <span class="deck-project-badge">WORK &amp; WORKSHOPS</span>
+            <span class="deck-project-metric">2026 HIGHLIGHTS</span>
           </div>
-          <h3 class="deck-project-title">High-Concurrency Reactive Systems</h3>
+          <h3 class="deck-project-title">Industry, Studio &amp; Campus Leadership</h3>
           <p class="deck-project-desc">
-            Production full-stack platforms with offline-first synchronization, resilient real-time state machines, and tactile web interfaces with micro-second event loops.
+            Hands-on web development, AI internship experience, and leading technical workshops at Amal Jyothi.
           </p>
           <div class="deck-spec-grid">
             <div class="deck-spec-item">
-              <span class="deck-spec-key">State Architecture</span>
-              <span class="deck-spec-val">Deterministic Event-Sourced</span>
+              <span class="deck-spec-key">NEXIGEN STUDIOS</span>
+              <span class="deck-spec-val">Partner · Web Dev</span>
             </div>
             <div class="deck-spec-item">
-              <span class="deck-spec-key">Network Protocol</span>
-              <span class="deck-spec-val">WebSockets + Fallbacks</span>
+              <span class="deck-spec-key">FlyRank AI</span>
+              <span class="deck-spec-val">Backend AI Intern (2026)</span>
             </div>
             <div class="deck-spec-item">
-              <span class="deck-spec-key">Mobile Layer</span>
-              <span class="deck-spec-val">Android Room DB + StateFlow</span>
+              <span class="deck-spec-key">AiTHRA 2K26</span>
+              <span class="deck-spec-val">FOSS &amp; AI Club Speaker</span>
             </div>
             <div class="deck-spec-item">
-              <span class="deck-spec-key">UI Responsiveness</span>
-              <span class="deck-spec-val">Hardware-Accelerated 60fps</span>
+              <span class="deck-spec-key">Google Program</span>
+              <span class="deck-spec-val">Top Lyria Artist</span>
             </div>
           </div>
           <div class="deck-tags">
-            <span class="deck-tag">TypeScript</span>
-            <span class="deck-tag">Node.js</span>
-            <span class="deck-tag">Kotlin / Android</span>
-            <span class="deck-tag">WebSockets</span>
+            <span class="deck-tag">NEXIGEN STUDIOS</span>
+            <span class="deck-tag">FlyRank AI</span>
+            <span class="deck-tag">ACM Vibefest 1st</span>
           </div>
-          <a href="projects.html" class="deck-link">
-            <span>Browse All 8 Full-Stack Projects</span>
+          <a href="#experience" class="deck-link">
+            <span>View Full Timeline</span>
             <svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6h10M7 2l4 4-4 4"/></svg>
           </a>
         </div>
@@ -475,6 +480,9 @@
       <!-- Featured 01: Captain Lakshmi: Invicta -->
       <div class="project-card featured prism-card reveal reveal-d2">
         <div class="prism-card-inner">
+          <div class="proj-thumb">
+            <img src="images/projects/capt-lakshmi.png" alt="Captain Lakshmi: Invicta — Web Design Preview" loading="lazy">
+          </div>
           <div style="display:flex;justify-content:space-between;align-items:flex-start;">
             <p class="project-type">Web Design · Visual Storytelling · Canvas 2D</p>
             <span class="proj-badge" style="display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:3px 8px;border-radius:12px;background:rgba(var(--accent-rgb),0.15);color:var(--nature);">● Live Demo</span>
@@ -501,6 +509,9 @@
       <!-- Featured 02: AFTERLIGHT -->
       <div class="project-card featured prism-card reveal reveal-d2">
         <div class="prism-card-inner">
+          <div class="proj-thumb">
+            <img src="images/projects/afterlight-lunar.jpg" alt="AFTERLIGHT — Apollo 12 &amp; Surveyor 3 Archival Visual" loading="lazy">
+          </div>
           <div style="display:flex;justify-content:space-between;align-items:flex-start;">
             <p class="project-type">UI/UX Direction · 3D Web Archive · NASA Data</p>
             <span class="proj-badge" style="display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:3px 8px;border-radius:12px;background:rgba(var(--accent-rgb),0.15);color:var(--nature);">● Live Demo</span>
@@ -527,6 +538,9 @@
       <!-- Featured 03: CRT Lock -->
       <div class="project-card prism-card reveal reveal-d3">
         <div class="prism-card-inner">
+          <div class="proj-thumb">
+            <img src="images/projects/crt-lock.png" alt="CRT Modular Lock — Interactive UI Preview" loading="lazy">
+          </div>
           <div style="display:flex;justify-content:space-between;align-items:flex-start;">
             <p class="project-type">Interactive Web · UI Mechanics</p>
             <span class="proj-badge" style="display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:3px 8px;border-radius:12px;background:rgba(var(--accent-rgb),0.15);color:var(--nature);">● Live Demo</span>
@@ -680,7 +694,7 @@
       </div>
     </div>
 
-    <!-- Interactive 3D Credentials Vault (From Uiverse.io by byllzz) -->
+    <!-- Interactive Credentials Vault -->
     <div class="credentials-vault-card reveal reveal-d2">
       <div class="vault-info">
         <div class="vault-badge">
@@ -819,176 +833,6 @@
       </div>
     </div>
 
-    <!-- Achievements Grid -->
-    <div class="achieve-grid">
-      <!-- 1. ACM Vibefest 2026 -->
-      <div class="achieve-card reveal reveal-d2">
-        <div class="achieve-card-top">
-          <span class="achieve-badge gold">🥇 1st Place Champion</span>
-          <span class="achieve-date">March 2026</span>
-        </div>
-        <h3 class="achieve-title">Vibefest Hackathon 2026</h3>
-        <p class="achieve-org">ACM-W Chapter · Association for Computing Machinery</p>
-        <p class="achieve-desc">
-          Awarded First Place in the 24-hour engineering hackathon organized by ACM-W in recognition of exceptional technical performance, innovative architecture, and outstanding rapid system execution.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">Hackathon Winner</span>
-          <span class="achieve-tag">ACM-W</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/vibefest-2026.jpg', 'ACM Vibefest 2026 — 1st Place Certificate of Achievement')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 2. Idea From Industry Challenge Season 2 -->
-      <div class="achieve-card reveal reveal-d3">
-        <div class="achieve-card-top">
-          <span class="achieve-badge gold">🏆 Phase 1 Winner</span>
-          <span class="achieve-date">Jan – Feb 2026</span>
-        </div>
-        <h3 class="achieve-title">Idea From Industry Challenge Season 2</h3>
-        <p class="achieve-org">MakerHub IEDC · BIRAC · Ministry of Education</p>
-        <p class="achieve-desc">
-          Selected as Phase 1 Winner in the state-level innovation challenge for architecting a real-time transit telemetry tracking and smart dynamic fare calculation system for public transit fleets, successfully advancing into Phase 2.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">Industry Challenge</span>
-          <span class="achieve-tag">Transit IoT</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/idea-industry-2026.jpg', 'Idea From Industry Season 2 — Winner Certificate of Achievement')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 3. AI Club Ideathon 2026 -->
-      <div class="achieve-card reveal reveal-d3">
-        <div class="achieve-card-top">
-          <span class="achieve-badge green">⚡ Victory / 1st Place</span>
-          <span class="achieve-date">February 2026</span>
-        </div>
-        <h3 class="achieve-title">AI Club Ideathon 2026</h3>
-        <p class="achieve-org">Artificial Intelligence Club · AJCE Autonomous</p>
-        <p class="achieve-desc">
-          Secured victory in the competitive AI Ideathon for conceptualizing algorithmic multi-agent crisis response dispatch (the precursor to AroggyaGram-3), evaluating autonomous triage and emergency proximity routing.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">AI Systems</span>
-          <span class="achieve-tag">Autonomous Agents</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/ai-club-2026.jpg', 'AI Club Ideathon 2026 — Victory Certificate of Appreciation')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 4. Smart India Hackathon 2026 -->
-      <div class="achieve-card reveal reveal-d4">
-        <div class="achieve-card-top">
-          <span class="achieve-badge blue">🏫 Institution Level</span>
-          <span class="achieve-date">2026</span>
-        </div>
-        <h3 class="achieve-title">Smart India Hackathon (SIH 2026)</h3>
-        <p class="achieve-org">MakerHub IEDC &amp; IIC · Amal Jyothi College of Engineering</p>
-        <p class="achieve-desc">
-          Selected at the Institution Level Competition for Smart India Hackathon 2026 with our systems proposal and prototype presentation.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">Institution Level</span>
-          <span class="achieve-tag">SIH 2026</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/sih-2026.jpg', 'Smart India Hackathon 2026 — Institution-Level Selection')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 5. K-DISC YIP 8.0 -->
-      <div class="achieve-card reveal reveal-d4">
-        <div class="achieve-card-top">
-          <span class="achieve-badge purple">🌱 State Participant</span>
-          <span class="achieve-date">October 2025</span>
-        </div>
-        <h3 class="achieve-title">Young Innovators Programme (YIP 8.0)</h3>
-        <p class="achieve-org">Kerala Development &amp; Innovation Strategic Council (K-DISC)</p>
-        <p class="achieve-desc">
-          Participant in the Young Innovators Programme (YIP 8.0) conducted by K-DISC, Government of Kerala. Awarded the official Certificate of Participation for submitting innovative technology solutions under the state innovation council.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">Govt of Kerala</span>
-          <span class="achieve-tag">K-DISC YIP</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/yip-2025.jpg', 'K-DISC YIP 8.0 — Certificate of Participation')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 6. NASA Space Apps Challenge 2025 -->
-      <div class="achieve-card reveal reveal-d5">
-        <div class="achieve-card-top">
-          <span class="achieve-badge cyan">🚀 Global Hackathon Participant</span>
-          <span class="achieve-date">October 2025</span>
-        </div>
-        <h3 class="achieve-title">NASA Space Apps Challenge 2025</h3>
-        <p class="achieve-org">National Aeronautics and Space Administration (NASA)</p>
-        <p class="achieve-desc">
-          Participant in the international NASA Space Apps Challenge 2025 hackathon, collaborating on Earth observation and space telemetry problem statements using open NASA scientific datasets.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">NASA</span>
-          <span class="achieve-tag">Space Telemetry</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/nasa-space-apps-2025.jpg', 'NASA Space Apps Challenge 2025 — Certificate of Participation')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 7. Blankspace Project Sprint -->
-      <div class="achieve-card reveal reveal-d5">
-        <div class="achieve-card-top">
-          <span class="achieve-badge green">⚙️ Relentless Execution</span>
-          <span class="achieve-date">2026</span>
-        </div>
-        <h3 class="achieve-title">Blankspace Project Sprint</h3>
-        <p class="achieve-org">Blankspace Technology Community</p>
-        <p class="achieve-desc">
-          Awarded Certificate of Completion in recognition of relentless execution, rapid product deployment, and transforming conceptual engineering designs into functioning community infrastructure.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">Rapid Delivery</span>
-          <span class="achieve-tag">Full-Stack</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/blankspace-sprint.jpg', 'Blankspace Project Sprint — Certificate of Completion')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-
-      <!-- 8. Azure '26 Public Speaking & Debate -->
-      <div class="achieve-card reveal reveal-d5">
-        <div class="achieve-card-top">
-          <span class="achieve-badge gold">🎙️ 3rd Prize (Podium)</span>
-          <span class="achieve-date">February 2026</span>
-        </div>
-        <h3 class="achieve-title">Extempore &amp; JamSpace (Azure '26)</h3>
-        <p class="achieve-org">Students' Council · Silver Jubilee Annual Fest</p>
-        <p class="achieve-desc">
-          Double podium finishes: 3rd Prize in Extempore English and 3rd Prize in JamSpace (Just A Minute), demonstrating fast real-time technical articulation, debate agility, and clear structured communication.
-        </p>
-        <div class="achieve-footer">
-          <span class="achieve-tag">Extempore</span>
-          <span class="achieve-tag">Communication</span>
-          <button class="cert-btn" onclick="openCert('images/certificates/extempore-2026.jpg', 'Azure 2026 — Extempore English Certificate of Achievement')">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            Verify Certificate
-          </button>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1039,44 +883,84 @@
   </div>
 </section>
 
-<!-- EXPERIENCE & RECOGNITION -->
+<!-- EXPERIENCE & WORKSHOPS -->
 <section id="experience">
   <div class="wrap">
-    <div class="section-label reveal">Milestones</div>
-    <h2 class="section-title reveal reveal-d1">Engineering <em>Journey</em></h2>
+    <div class="section-label reveal">Experience &amp; Community</div>
+    <h2 class="section-title reveal reveal-d1">Work, Workshops &amp; <em>Media</em></h2>
     <p class="section-subtitle reveal reveal-d2" style="max-width:540px;margin-top:8px;">
-      Proven delivery across production software, competitive hackathons, and hardware-software systems.
+      Studio web development, internship experience, technical workshops, and creative media work.
     </p>
+
+    <!-- Visual Workshop & Community Photo Strip (from LinkedIn) -->
+    <div class="workshop-strip reveal reveal-d2">
+      <div class="workshop-photo-card">
+        <img src="images/workshops/aiclub-stage.jpg" alt="Speaking at AI Club AJCE Workshop during AiTHRA 2K26" loading="lazy">
+        <div class="workshop-photo-caption">
+          <strong>Speaker · AI Club Workshop (AiTHRA 2K26)</strong>
+          Presenting practical web &amp; AI prototyping tools to students.
+        </div>
+      </div>
+      <div class="workshop-photo-card">
+        <img src="images/workshops/aiclub-mentoring.jpg" alt="Hands-on mentoring at AiTHRA 2K26" loading="lazy">
+        <div class="workshop-photo-caption">
+          <strong>Hands-On Mentoring · AiTHRA 2K26</strong>
+          Guiding attendees through Google Stitch &amp; AI Studio workflows.
+        </div>
+      </div>
+      <div class="workshop-photo-card">
+        <img src="images/workshops/foss-aithra-group.jpg" alt="FOSS Club AJCE On-Device AI Workshop Team" loading="lazy">
+        <div class="workshop-photo-caption">
+          <strong>FOSS Club AJCE · On-Device AI &amp; Promo Reel</strong>
+          Led workshop + produced the promotional Instagram reel (@fossclubajce).
+        </div>
+      </div>
+    </div>
 
     <div class="timeline-wrap">
       <div class="timeline-item highlight reveal reveal-d2">
-        <div class="timeline-time">2026 — Present<br/><span style="color:var(--nature);font-size:11px;">● SIH 2026 · Institution Level</span></div>
+        <div class="timeline-time">Jun 2026 — Present<br/><span style="color:var(--nature);font-size:11px;">● Active Studio Role</span></div>
         <div>
-          <h3 class="timeline-role">Phoenix X — Search &amp; Rescue Drone Concept (SIH 2026)</h3>
-          <div class="timeline-org">Smart India Hackathon 2026 (PS: SIH26177) · College-Level Selection</div>
+          <h3 class="timeline-role">Partner · Web Developer &amp; Designer</h3>
+          <div class="timeline-org">NEXIGEN STUDIOS · Self-employed</div>
           <p class="timeline-desc">
-            Authored the systems concept for <strong>Phoenix X</strong> and built a web-based cockpit UI prototype (<a href="https://phoenix-sar-uav.vercel.app" target="_blank" style="color:var(--nature);">phoenix-sar-uav.vercel.app</a>) for disaster-response drone navigation. Selected at the institution level for SIH 2026.
+            Designing and building modern websites, UI/UX layouts, and branding assets using HTML/CSS, Figma, and AI-assisted web workflows.
           </p>
           <div class="timeline-tags">
-            <span class="timeline-tag">SIH 2026 (SIH26177)</span>
-            <span class="timeline-tag">Institution Level</span>
-            <span class="timeline-tag">Web Cockpit UI</span>
+            <span class="timeline-tag">Web Development</span>
+            <span class="timeline-tag">UI/UX &amp; Branding</span>
+            <span class="timeline-tag">NEXIGEN STUDIOS</span>
           </div>
         </div>
       </div>
 
       <div class="timeline-item reveal reveal-d2">
-        <div class="timeline-time">2026</div>
+        <div class="timeline-time">Jul — Sep 2026<br/><span style="color:var(--nature);font-size:11px;">● Remote Internship</span></div>
         <div>
-          <h3 class="timeline-role">Hackathon Wins &amp; Prototyping</h3>
-          <div class="timeline-org">ACM Vibefest 2026 &amp; AI Club Ideathon 2026</div>
+          <h3 class="timeline-role">Backend AI Engineer Intern</h3>
+          <div class="timeline-org">FlyRank AI · Organic Growth Platform</div>
           <p class="timeline-desc">
-            Won <strong>1st Place at ACM Vibefest Hackathon</strong> (March 2026) and <strong>1st Place at AI Club Ideathon</strong> (Feb 2026) for rapid prototyping and clear product pitching.
+            Worked remotely as an engineering intern with FlyRank AI, supporting backend AI workflows for organic growth automation.
           </p>
           <div class="timeline-tags">
+            <span class="timeline-tag">FlyRank AI</span>
+            <span class="timeline-tag">Remote Internship</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-d3">
+        <div class="timeline-time">2026</div>
+        <div>
+          <h3 class="timeline-role">Workshops, Google Top Lyria Artist &amp; Hackathon Wins</h3>
+          <div class="timeline-org">FOSS Club AJCE · AI Club AJCE · ACM Vibefest</div>
+          <p class="timeline-desc">
+            Led workshops at <strong>AiTHRA 2K26</strong> (FOSS Club On-Device AI &amp; AI Club Google Tools), recognized as <strong>Top Lyria Artist</strong> in the Google Student Ambassador Program, and won <strong>1st Place at ACM Vibefest 2026</strong> &amp; <strong>AI Club Ideathon</strong>.
+          </p>
+          <div class="timeline-tags">
+            <span class="timeline-tag">Workshop Speaker</span>
             <span class="timeline-tag">1st Place Hackathon</span>
-            <span class="timeline-tag">Rapid Prototyping</span>
-            <span class="timeline-tag">Product Pitch</span>
+            <span class="timeline-tag">Top Lyria Artist</span>
           </div>
         </div>
       </div>
@@ -1102,27 +986,12 @@
           <h3 class="timeline-role">Design, Video Editing &amp; Students' Council Media</h3>
           <div class="timeline-org">Students' Council &amp; College Clubs · Amal Jyothi</div>
           <p class="timeline-desc">
-            2+ years of hands-on video editing, ad creation, and graphic design using <strong>Figma and Canva</strong>—producing posters, reels, and promo content for college events and clubs.
+            2+ years of hands-on video editing (<strong>DaVinci Resolve, Kdenlive</strong>), ad creation, and graphic design using <strong>Figma and Canva</strong>—producing posters, reels, and promo content for college events and clubs.
           </p>
           <div class="timeline-tags">
             <span class="timeline-tag">Video Editing (2+ Yrs)</span>
             <span class="timeline-tag">Figma &amp; Canva</span>
             <span class="timeline-tag">On-Camera</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item reveal reveal-d4">
-        <div class="timeline-time">2025</div>
-        <div>
-          <h3 class="timeline-role">NASA Space Apps &amp; K-DISC YIP 8.0</h3>
-          <div class="timeline-org">Competitions &amp; Early Prototypes</div>
-          <p class="timeline-desc">
-            Participated in the <strong>NASA Space Apps Challenge 2025</strong> and the <strong>K-DISC Young Innovators Programme (YIP 8.0)</strong> under the Government of Kerala.
-          </p>
-          <div class="timeline-tags">
-            <span class="timeline-tag">NASA Space Apps</span>
-            <span class="timeline-tag">K-DISC YIP 8.0</span>
           </div>
         </div>
       </div>
@@ -1145,57 +1014,6 @@
   </div>
 </section>
 
-<!-- IDEAS TEASER -->
-<section id="ideas">
-  <div class="wrap">
-    <div class="ideas-header">
-      <div>
-        <div class="section-label reveal">R&amp;D Thinking</div>
-        <h2 class="section-title reveal reveal-d1">Ideas <em>Lab</em></h2>
-      </div>
-      <p class="section-subtitle reveal reveal-d2" style="max-width:320px;font-size:13px;">
-        Exploratory systems, architectural hypotheses, and experiments under active research.
-      </p>
-    </div>
-
-    <div class="ideas-teaser-grid">
-      <div class="idea-teaser reveal reveal-d2" data-status="building">
-        <div class="teaser-top">
-          <span style="font-size:11px;color:var(--faint)">01</span>
-          <span class="status-pill sp-building">Building</span>
-        </div>
-        <h3 class="idea-teaser-title">Permission Layers in AI Interfaces</h3>
-        <p class="idea-teaser-hook">What if users possessed verifiable cryptographic clarity over what model agents ingest?</p>
-      </div>
-
-      <div class="idea-teaser reveal reveal-d3" data-status="exploring">
-        <div class="teaser-top">
-          <span style="font-size:11px;color:var(--faint)">02</span>
-          <span class="status-pill sp-exploring">Exploring</span>
-        </div>
-        <h3 class="idea-teaser-title">Dynamic Telemetry Adaptation</h3>
-        <p class="idea-teaser-hook">Predictive vehicle wear curves updated via streaming distributed sensor heuristics.</p>
-      </div>
-
-      <div class="idea-teaser reveal reveal-d4" data-status="thinking">
-        <div class="teaser-top">
-          <span style="font-size:11px;color:var(--faint)">03</span>
-          <span class="status-pill sp-thinking">Thinking</span>
-        </div>
-        <h3 class="idea-teaser-title">Friction by Design in Safety Systems</h3>
-        <p class="idea-teaser-hook">Why removing all UI friction in critical decision paths is often an anti-pattern.</p>
-      </div>
-    </div>
-
-    <div class="ideas-cta-bar reveal reveal-d5">
-      <p class="ideas-cta-text">
-        <strong>Active systems R&amp;D</strong> — spanning distributed intelligence, sensor networks, and human-computer ergonomics.
-      </p>
-      <a class="btn btn-ghost" href="ideas-lab.html">Explore the Ideas Lab →</a>
-    </div>
-  </div>
-</section>
-
 <!-- CONTACT -->
 <section id="contact">
   <div class="wrap">
@@ -1205,8 +1023,7 @@
     <div class="contact-grid">
       <div class="contact-left reveal reveal-d2">
         <p class="contact-body">
-          Interested in discussing a software engineering role, distributed systems architecture, or ambitious 0→1 products?
-          Drop me an email or connect across my developer profiles.
+          Looking for a web developer who can also handle UI design, video editing, and product content at a startup? Drop me an email or connect on LinkedIn and GitHub.
         </p>
 
         <!-- One-Click Instant Copy Email Bar -->
