@@ -6,7 +6,7 @@
   <style>
     @page {
       size: A4;
-      margin: 9.5mm 13mm 9.5mm 13mm;
+      margin: 10.5mm 13mm 10.5mm 13mm;
     }
 
     * {
@@ -35,10 +35,28 @@
 
     /* HEADER */
     .header {
-      text-align: center;
-      padding-bottom: 6px;
-      margin-bottom: 7px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 8px;
+      margin-bottom: 9px;
       border-bottom: 1.5px solid #0f172a;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-photo {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      object-fit: cover;
+      object-position: center 15%;
+      border: 1.5px solid #cbd5e1;
+      flex-shrink: 0;
     }
 
     .name {
@@ -61,12 +79,19 @@
 
     .contact-bar {
       display: flex;
-      justify-content: center;
+      justify-content: flex-start;
       align-items: center;
-      flex-wrap: nowrap;
-      gap: 7px;
+      flex-wrap: wrap;
+      gap: 5px 7px;
       font-size: 8pt;
       color: #475569;
+    }
+
+    .summary-text {
+      font-size: 8.7pt;
+      color: #334155;
+      line-height: 1.4;
+      margin-bottom: 9px;
     }
 
     .contact-item {
@@ -81,7 +106,7 @@
 
     /* SECTION */
     .section {
-      margin-bottom: 9px;
+      margin-bottom: 11px;
     }
 
     .section-title {
@@ -268,22 +293,29 @@
 
   <!-- HEADER -->
   <header class="header">
-    <h1 class="name">Justin Joe Mathew</h1>
-    <div class="tagline">2nd-Year B.Tech CSE Student @ Amal Jyothi · UI/Graphic Design, Video Editing &amp; Web</div>
-    <div class="contact-bar">
-      <span class="contact-item"><a href="mailto:jvstin47@gmail.com">jvstin47@gmail.com</a></span>
-      <span class="contact-sep">•</span>
-      <span class="contact-item"><a href="tel:+919539141210">+91 9539141210</a></span>
-      <span class="contact-sep">•</span>
-      <span class="contact-item">Kerala, India</span>
-      <span class="contact-sep">•</span>
-      <span class="contact-item"><a href="https://jvstin47.vercel.app" target="_blank">jvstin47.vercel.app</a></span>
-      <span class="contact-sep">•</span>
-      <span class="contact-item"><a href="https://github.com/jvstin47" target="_blank">github.com/jvstin47</a></span>
-      <span class="contact-sep">•</span>
-      <span class="contact-item"><a href="https://linkedin.com/in/jvstin47" target="_blank">linkedin.com/in/jvstin47</a></span>
+    <div class="header-main">
+      <h1 class="name">Justin Joe Mathew</h1>
+      <div class="tagline">2nd-Year B.Tech CSE Student @ Amal Jyothi · UI/Graphic Design, Video Editing &amp; Web</div>
+      <div class="contact-bar">
+        <span class="contact-item"><a href="mailto:jvstin47@gmail.com">jvstin47@gmail.com</a></span>
+        <span class="contact-sep">•</span>
+        <span class="contact-item"><a href="tel:+919539141210">+91 9539141210</a></span>
+        <span class="contact-sep">•</span>
+        <span class="contact-item">Kerala, India</span>
+        <span class="contact-sep">•</span>
+        <span class="contact-item"><a href="https://jvstin47.vercel.app" target="_blank">jvstin47.vercel.app</a></span>
+        <span class="contact-sep">•</span>
+        <span class="contact-item"><a href="https://github.com/jvstin47" target="_blank">github.com/jvstin47</a></span>
+        <span class="contact-sep">•</span>
+        <span class="contact-item"><a href="https://linkedin.com/in/jvstin47" target="_blank">linkedin.com/in/jvstin47</a></span>
+      </div>
     </div>
+    <img src="./pfp.jpg" alt="Justin Joe Mathew" class="header-photo">
   </header>
+
+  <p class="summary-text">
+    2nd-year B.Tech CSE student with 2+ years of hands-on video editing, graphic/UI design, and campus media production, alongside early-stage web and hackathon prototyping. Comfortable presenting on camera, shipping fast under deadlines, and bridging design and tech teams.
+  </p>
 
   <!-- TECHNICAL & CREATIVE SKILLS -->
   <section class="section">
@@ -323,6 +355,7 @@
     </div>
 
     <div class="edu-note">
+      <span style="font-weight:600; color:#1e293b;">Relevant Coursework:</span> Data Structures &amp; Algorithms, C Programming, Python, Digital Logic &amp; Computer Organization.<br>
       <span style="font-weight:600; color:#1e293b;">Prior Schooling:</span> Completed early education across 5 schools spanning <strong>Dubai (UAE), New Delhi, and Kerala</strong>.
     </div>
   </section>
@@ -355,6 +388,7 @@
       </div>
       <ul class="bullet-list">
         <li>24-hour hackathon prototype packaged into an Android APK with Capacitor; handled product flow, UI direction, and team pitch.</li>
+        <li>Structured around a React + Leaflet frontend backed by Supabase storage for live crisis-request triage and voice input.</li>
       </ul>
     </div>
 
@@ -373,6 +407,7 @@
       </div>
       <ul class="bullet-list">
         <li>Created the disaster-response UAV proposal, pitch, and mission cockpit UI concept selected by K-DISC (YIP 9.0) and at the college level for SIH 2026.</li>
+        <li>Designed the interactive web cockpit prototype for telemetry visualization, mission status tracking, and live judge demos.</li>
       </ul>
     </div>
 
@@ -390,6 +425,7 @@
       </div>
       <ul class="bullet-list">
         <li>Created the layout, archival image selection, and section flow for an interactive tribute to Dr. Lakshmi Sahgal.</li>
+        <li>Structured multi-chapter historical storytelling with clean editorial typography and responsive mobile viewing.</li>
       </ul>
     </div>
   </section>
@@ -399,12 +435,22 @@
     <h2 class="section-title">Campus &amp; Creative Work</h2>
     <div class="project-item">
       <div class="project-header">
-        <span class="project-title">Media, Design &amp; Club Execom — AJCE Students' Council &amp; Tech Clubs</span>
+        <span class="project-title">Video Editor, Designer &amp; Media — Students' Council &amp; @jvstin.studio</span>
         <div class="project-links">2024 – Present</div>
       </div>
       <ul class="bullet-list">
-        <li>Edited promo reels, event recaps, and short-form ads in DaVinci Resolve &amp; Kdenlive; designed event posters and UI mockups in Canva &amp; Figma.</li>
-        <li>Active team member across <strong>GDG on Campus AJCE</strong> (Tech Team), <strong>AI Club AJCE</strong> (Execom &amp; Media), and <strong>FOSS Club AJCE</strong> (Execom); delivered session/demo work at <strong>AiTHRA 2K26</strong>.</li>
+        <li>2+ years editing promo reels, event recaps, and short-form ads in DaVinci Resolve &amp; Kdenlive for Students' Council events and collaborations.</li>
+        <li>Designed event posters, social assets, and UI mockups in Canva &amp; Figma; handled on-camera presenting and promo shoots.</li>
+      </ul>
+    </div>
+    <div class="project-item">
+      <div class="project-header">
+        <span class="project-title">Execom &amp; Tech Team — GDG on Campus, AI Club &amp; FOSS Club AJCE</span>
+        <div class="project-links">2026 – 2027</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Selected for <strong>GDG on Campus AJCE</strong> (Tech Team), <strong>AI Club AJCE</strong> (Execom &amp; Media), and <strong>FOSS Club AJCE</strong> (Execom).</li>
+        <li>Co-led technical workshops and demo sessions at <strong>AiTHRA 2K26</strong> alongside producing club promo media.</li>
       </ul>
     </div>
   </section>
