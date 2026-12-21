@@ -15,11 +15,11 @@
   'use strict';
 
   const STORAGE_KEY = 'accent-color';
-  const DEFAULT_HEX = '#77dcee';
+  const DEFAULT_HEX = '#7996ce';
 
   const PRESETS = [
-    { id: 'cyan',     name: 'Ice Cyan', hex: '#77dcee' },
-    { id: 'emerald',  name: 'Emerald',  hex: '#10b981' },
+    { id: 'slate-blue', name: 'Suit Blue', hex: '#7996ce' },
+    { id: 'emerald',    name: 'Emerald',   hex: '#10b981' },
     { id: 'obsidian', name: 'Black',    hex: '#111827' },
     { id: 'cobalt',   name: 'Cobalt',   hex: '#3b82f6' },
     { id: 'violet',   name: 'Violet',   hex: '#8b5cf6' },
