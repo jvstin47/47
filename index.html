@@ -350,27 +350,52 @@
           <div class="deck-posts-section">
             <div class="deck-posts-header">
               <span class="deck-posts-label">RECENT LINKEDIN POSTS</span>
-              <a href="https://www.linkedin.com/in/jvstin47/recent-activity/all/" target="_blank" class="deck-posts-all">All Posts ↗</a>
+              <div class="deck-carousel-controls">
+                <button type="button" class="deck-car-btn" id="deck-car-prev" aria-label="Previous LinkedIn post">‹</button>
+                <span class="deck-car-count" id="deck-car-count">1 / 4</span>
+                <button type="button" class="deck-car-btn" id="deck-car-next" aria-label="Next LinkedIn post">›</button>
+              </div>
             </div>
-            <div class="deck-posts-grid">
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7527717361186123776/" target="_blank" rel="noopener noreferrer" class="deck-post-thumb" title="AiTHRA 2K26 FOSS Club Workshop on LinkedIn">
+            <div class="deck-carousel" id="deck-linkedin-carousel">
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7527717361186123776/" target="_blank" rel="noopener noreferrer" class="deck-car-slide is-active" data-caption="AiTHRA 2K26 · FOSS Club AJCE Workshop">
                 <img src="images/workshops/foss-aithra-group.jpg" alt="AiTHRA 2K26 FOSS Club Workshop" loading="lazy">
-                <span class="deck-post-cap">FOSS · AiTHRA ↗</span>
               </a>
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7527665862892277760/" target="_blank" rel="noopener noreferrer" class="deck-post-thumb" title="AiTHRA 2K26 AI Club Session on LinkedIn">
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7527665862892277760/" target="_blank" rel="noopener noreferrer" class="deck-car-slide" data-caption="AiTHRA 2K26 · AI Club Session">
                 <img src="images/linkedin/aiclub-aithra.jpg" alt="AiTHRA 2K26 AI Club Session" loading="lazy">
-                <span class="deck-post-cap">AI Club · AiTHRA ↗</span>
               </a>
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7483066818874585090/" target="_blank" rel="noopener noreferrer" class="deck-post-thumb" title="Top Lyria Artist Recognition on LinkedIn">
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7483066818874585090/" target="_blank" rel="noopener noreferrer" class="deck-car-slide" data-caption="Google Student Ambassador · Top Lyria Artist">
                 <img src="images/linkedin/lyria-artist.jpg" alt="Top Lyria Artist Recognition" loading="lazy">
-                <span class="deck-post-cap">Lyria Artist ↗</span>
               </a>
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7477316260456890369/" target="_blank" rel="noopener noreferrer" class="deck-post-thumb" title="Idea From Industry Phase 1 Winner on LinkedIn">
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7477316260456890369/" target="_blank" rel="noopener noreferrer" class="deck-car-slide" data-caption="Idea From Industry S2 · Phase 1 Winner">
                 <img src="images/linkedin/idea-industry.jpg" alt="Idea From Industry Phase 1 Winner" loading="lazy">
-                <span class="deck-post-cap">Industry S2 ↗</span>
               </a>
+            </div>
+            <div class="deck-car-footer">
+              <span class="deck-car-caption" id="deck-car-caption">AiTHRA 2K26 · FOSS Club AJCE Workshop</span>
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7527717361186123776/" target="_blank" rel="noopener noreferrer" class="deck-posts-all" id="deck-car-link">Open Post ↗</a>
             </div>
           </div>
+          <script>
+            (function () {
+              const slides = Array.from(document.querySelectorAll('#deck-linkedin-carousel .deck-car-slide'));
+              const prev = document.getElementById('deck-car-prev');
+              const next = document.getElementById('deck-car-next');
+              const count = document.getElementById('deck-car-count');
+              const caption = document.getElementById('deck-car-caption');
+              const link = document.getElementById('deck-car-link');
+              if (!slides.length || !prev || !next) return;
+              let idx = 0;
+              function render(i) {
+                idx = (i + slides.length) % slides.length;
+                slides.forEach((s, n) => s.classList.toggle('is-active', n === idx));
+                count.textContent = (idx + 1) + ' / ' + slides.length;
+                caption.textContent = slides[idx].dataset.caption || '';
+                link.href = slides[idx].href;
+              }
+              prev.addEventListener('click', () => render(idx - 1));
+              next.addEventListener('click', () => render(idx + 1));
+            })();
+          </script>
           <div class="deck-tags">
             <span class="deck-tag">NEXIGEN STUDIOS</span>
             <span class="deck-tag">AiTHRA 2K26</span>

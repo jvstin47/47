@@ -2711,17 +2711,19 @@ body.light .deck-tag {
   border-color: #b8dac7;
 }
 
-/* Recent LinkedIn Posts Strip in Experience Tab */
+/* Recent LinkedIn Posts Carousel in Experience Tab */
 .deck-posts-section {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
 }
 
-.deck-posts-header {
+.deck-posts-header,
+.deck-car-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
 }
 
 .deck-posts-label {
@@ -2736,79 +2738,111 @@ body.light .deck-posts-label {
   color: #4b6b55;
 }
 
-.deck-posts-all {
-  font-family: var(--font-mono);
-  font-size: 8.5px;
-  color: var(--nature);
-  text-decoration: none;
-  opacity: 0.85;
-  transition: opacity 0.2s ease;
-}
-
-.deck-posts-all:hover {
-  opacity: 1;
-  text-decoration: underline;
-}
-
-.deck-posts-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+.deck-carousel-controls {
+  display: inline-flex;
+  align-items: center;
   gap: 6px;
 }
 
-@media (max-width: 520px) {
-  .deck-posts-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.deck-post-thumb {
-  position: relative;
-  display: block;
-  aspect-ratio: 16 / 10;
-  border-radius: 5px;
-  overflow: hidden;
-  border: 1px solid rgba(var(--accent-rgb), 0.22);
+.deck-car-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid rgba(var(--accent-rgb), 0.28);
   background: rgba(4, 14, 8, 0.7);
-  text-decoration: none;
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  color: #ecfdf5;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, background 0.2s ease;
 }
 
-.deck-post-thumb:hover {
-  transform: translateY(-2px);
+.deck-car-btn:hover {
   border-color: var(--nature);
+  background: rgba(var(--accent-rgb), 0.18);
 }
 
-body.light .deck-post-thumb {
+body.light .deck-car-btn {
+  background: #edf4ef;
+  border-color: #b8dac7;
+  color: #041209;
+}
+
+body.light .deck-car-btn:hover {
+  border-color: #047857;
+}
+
+.deck-car-count {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: #94a3b8;
+  min-width: 28px;
+  text-align: center;
+}
+
+body.light .deck-car-count {
+  color: #4b6b55;
+}
+
+.deck-carousel {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(var(--accent-rgb), 0.25);
+  background: rgba(4, 14, 8, 0.7);
+}
+
+body.light .deck-carousel {
   background: #edf4ef;
   border-color: #b8dac7;
 }
 
-body.light .deck-post-thumb:hover {
-  border-color: #047857;
+.deck-car-slide {
+  display: none;
+  width: 100%;
+  height: 100%;
 }
 
-.deck-post-thumb img {
+.deck-car-slide.is-active {
+  display: block;
+}
+
+.deck-car-slide img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.deck-post-cap {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 10px 5px 3px;
+.deck-car-caption {
   font-family: var(--font-mono);
-  font-size: 7.5px;
-  font-weight: 600;
-  color: #ecfdf5;
-  background: linear-gradient(to top, rgba(3, 12, 7, 0.88), transparent);
+  font-size: 9.5px;
+  color: #cbd5e1;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+body.light .deck-car-caption {
+  color: #143820;
+}
+
+.deck-posts-all {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--nature);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.deck-posts-all:hover {
+  text-decoration: underline;
 }
 
 .deck-link {
