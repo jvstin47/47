@@ -2,7 +2,7 @@
 
 > *2nd-Year B.Tech CSE @ Amal Jyothi · Web Development, UI Design & Video Production.*
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-jvstin47.github.io%2F47-10b981?style=for-the-badge&logo=github)](https://jvstin47.github.io/47/)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-jvstin47.vercel.app-10b981?style=for-the-badge&logo=vercel)](https://jvstin47.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Tests: Passing](https://img.shields.io/badge/Tests-5%2F5%20Passing-34d399?style=for-the-badge)](test-suite.js)
 
@@ -24,7 +24,7 @@ Built with **HTML5, CSS3, and modular Vanilla JavaScript**—featuring a dual-th
 | **02** | **[AFTERLIGHT — Apollo 12 Archive](https://afterlight-rouge.vercel.app/)** | UI/UX Direction · Three.js · NASA Archives | [Live 3D Archive ↗](https://afterlight-rouge.vercel.app/) · [GitHub](https://github.com/jvstin47/AfterLight) |
 | **03** | **[CRT Modular Lock](https://crt-chinese-reminder-theorem.vercel.app)** | Interactive Web · UI Mechanics | [Live App ↗](https://crt-chinese-reminder-theorem.vercel.app) · [GitHub](https://github.com/jvstin47/CRT--Chinese-Reminder-Theorem) |
 | **04** | **[AroggyaGram-3](https://github.com/jvstin47/AroggyaGram-3)** | Hackathon Prototype · **1st Place ACM Vibefest 2026** | [GitHub](https://github.com/jvstin47/AroggyaGram-3) |
-| **05** | **[Phoenix X — SAR Drone Concept](https://phoenix-sar-uav.vercel.app)** | Systems Concept · Web Cockpit UI · **SIH 2026 (Institution Level)** | [Cockpit Demo ↗](https://phoenix-sar-uav.vercel.app) · [GitHub](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV) |
+| **05** | **[Phoenix X — SAR Drone Concept](https://phoenix-sar-uav.vercel.app)** | Systems Concept · Web Cockpit UI · **YIP 9.0 Preliminary Winner (K-DISC) & SIH 2026** | [Cockpit Demo ↗](https://phoenix-sar-uav.vercel.app) · [GitHub](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV) |
 
 *(Additional prototypes and case studies are documented in [`projects.html`](projects.html).)*
 
@@ -34,7 +34,7 @@ Built with **HTML5, CSS3, and modular Vanilla JavaScript**—featuring a dual-th
 
 * **Partner · Web Developer & Designer** — **NEXIGEN STUDIOS** (Jun 2026 – Present)
 * **Club Execom (2026–27):** **GDG on Campus AJCE** (Tech Team) · **AI Club AJCE** (Execom & Media Team) · **FOSS Club AJCE** (Execom)
-* **Competitions & Honors:** 1st Place **ACM Vibefest 2026** · 1st Place **AI Club Ideathon 2026** · Stage 1 Winner **Idea From Industry S2** · **SIH 2026** Institution-Level Selection · Double 3rd Prize **Azure 2026** (Extempore & JamSpace) · **Principal's Honours List** (AJCE) · **Top Lyria Artist** (Google Student Ambassador)
+* **Competitions & Honors:** **Preliminary Winner, YIP 9.0 (K-DISC)** (Phoenix-X SAR UAV) · 1st Place **ACM Vibefest 2026** · 1st Place **AI Club Ideathon 2026** · Stage 1 Winner **Idea From Industry S2** · **SIH 2026** Institution-Level Selection · Double 3rd Prize **Azure 2026** (Extempore & JamSpace) · **Principal's Honours List** (AJCE) · **Top Lyria Artist** (Google Student Ambassador)
 * **Design & Video Media:** 2+ years editing with **DaVinci Resolve & Kdenlive**, UI/graphic design in **Figma & Canva**, and promo/ad production for Students' Council & clubs ([`@jvstin.studio`](https://www.instagram.com/jvstin.studio/)).
 
 ---
