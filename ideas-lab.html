@@ -86,6 +86,33 @@
 </head>
 <body>
 
+<!-- FUTURISTIC 3D GYROSCOPE PRELOADER -->
+<div id="site-preloader" class="site-preloader" aria-label="Systems Initializing">
+  <div class="preloader-backdrop"></div>
+  <div class="preloader-content">
+    <div class="svg-frame" id="preloader-gyro">
+      <svg style="--i:0;--j:0;"><g id="out1"><path d="M72 172C72 116.772 116.772 72 172 72C227.228 72 272 116.772 272 172C272 227.228 227.228 272 172 272C116.772 272 72 227.228 72 172ZM197.322 172C197.322 158.015 185.985 146.678 172 146.678C158.015 146.678 146.678 158.015 146.678 172C146.678 185.985 158.015 197.322 172 197.322C185.985 197.322 197.322 185.985 197.322 172Z"></path></g></svg>
+      <svg style="--i:1;--j:1;"><g id="out2"><path fill="#00FFFF" d="M172 90.0557C184.677 90.0557 197.18 92.9967 208.528 98.6474C219.875 104.298 229.757 112.505 237.396 122.621L234.126 125.09C226.869 115.479 217.481 107.683 206.701 102.315C195.921 96.9469 184.043 94.1529 172 94.1529V90.0557Z"></path></g></svg>
+      <svg style="--i:0;--j:2;"><path stroke="#00FFFF" d="M240.944 172C240.944 187.951 235.414 203.408 225.295 215.738C215.176 228.068 201.095 236.508 185.45 239.62C169.806 242.732 153.567 240.323 139.5 232.804C125.433 225.285 114.408 213.12 108.304 198.384C102.2 183.648 101.394 167.25 106.024 151.987C110.654 136.723 120.434 123.537 133.696 114.675C146.959 105.813 162.884 101.824 178.758 103.388C194.632 104.951 209.472 111.97 220.751 123.249" id="out3"></path></svg>
+      <svg style="--i:2;--j:4;"><path fill="#00FFFF" d="M172 166.445C175.068 166.445 177.556 168.932 177.556 172C177.556 175.068 175.068 177.556 172 177.556C168.932 177.556 166.444 175.068 166.444 172C166.444 168.932 168.932 166.445 172 166.445Z" id="center"></path></svg>
+    </div>
+    <div class="preloader-telemetry">
+      <div class="preloader-status-line">
+        <span class="preloader-pulse-dot"></span>
+        <span id="preloader-status-text">INITIALIZING SUBSYSTEMS...</span>
+      </div>
+      <div class="preloader-progress-wrap">
+        <div class="preloader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-meta">
+        <span>CORE // QUANTUM BUS</span>
+        <span id="preloader-pct">0%</span>
+      </div>
+      <div class="preloader-skip-hint">CLICK ANYWHERE OR ESC TO ENTER</div>
+    </div>
+  </div>
+</div>
+
 <!-- NAV -->
 <nav class="site-nav">
   <div class="nav-inner">

@@ -1066,24 +1066,17 @@
       }, 55);
     }
 
-    // Check if user already visited this session (avoid repetitive blocking)
-    const hasLoaded = sessionStorage.getItem('preloader_seen');
-    if (hasLoaded) {
-      dismissPreloader();
-      window.triggerCyberneticPreloader = function() {
-        preloader.style.display = 'flex';
-        preloader.classList.remove('preloader-exit');
-        isDismissed = false;
-        runSimulation();
-      };
-      return;
-    }
-
-    sessionStorage.setItem('preloader_seen', 'true');
+    // Play preloader on every page navigation (including back/forward cache)
     runSimulation();
 
     window.addEventListener('load', () => {
-      setTimeout(dismissPreloader, 400);
+      setTimeout(dismissPreloader, 350);
+    });
+
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted && window.triggerCyberneticPreloader) {
+        window.triggerCyberneticPreloader();
+      }
     });
 
     window.triggerCyberneticPreloader = function() {
