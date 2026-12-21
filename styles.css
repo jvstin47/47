@@ -27,16 +27,16 @@
   --faint:       #a3c7b2;              /* Bright legible label pine (6.4:1 contrast) */
   --muted:       #7da88f;              /* Clear meta text (4.8:1 contrast) */
 
-  /* Pure Nature Palette: Deep Pine, Emerald & Alpine Glacier */
-  --nature:         #10b981;              /* Primary Accent: Emerald Forest */
-  --nature-hi:      #34d399;              /* Hover Accent: Fresh Spring Sprout */
-  --nature-dim:     #047857;              /* Deep Pine */
+  /* Pure Nature Palette: Ice Cyan Default & Alpine Glacier */
+  --nature:         #77dcee;              /* Primary Accent: Ice Cyan */
+  --nature-hi:      #9ae8f5;              /* Hover Accent */
+  --nature-dim:     #0e7490;              /* Deep Cyan */
   --nature-glow:    rgba(var(--accent-rgb), 0.16);
   --glacier:        #2dd4bf;              /* Mountain Glacier Teal */
   --sprout:         #4ade80;              /* Morning Sprout */
-  --accent-rgb:     16, 185, 129;
-  --accent-hi-rgb:  52, 211, 153;
-  --accent-dim-rgb: 4, 120, 87;
+  --accent-rgb:     119, 220, 238;
+  --accent-hi-rgb:  154, 232, 245;
+  --accent-dim-rgb: 14, 116, 144;
   --glacier-rgb:    45, 212, 191;
   --sprout-rgb:     74, 222, 128;
 
@@ -84,16 +84,16 @@ html.light {
   --faint:       #143820;              /* Dark legible pine labels (>9:1 contrast ratio) */
   --muted:       #204c2e;              /* Clear metadata (>7:1 contrast ratio) */
 
-  /* High-Contrast Nature Palette */
-  --nature:         #047857;              /* Deep vivid emerald */
-  --nature-hi:      #065f46;              /* Deep pine evergreen on hover */
-  --nature-dim:     #022c22;              /* Deep Ancient Pine */
+  /* High-Contrast Ice Cyan Palette (Light Mode) */
+  --nature:         #0b6d7e;              /* High-contrast cyan ink */
+  --nature-hi:      #095866;              /* Deep cyan on hover */
+  --nature-dim:     #063d47;              /* Deepest cyan */
   --nature-glow:    rgba(var(--accent-rgb), 0.14);
   --glacier:        #0f766e;
   --sprout:         #15803d;
-  --accent-rgb:     4, 120, 87;
-  --accent-hi-rgb:  6, 95, 70;
-  --accent-dim-rgb: 2, 44, 34;
+  --accent-rgb:     11, 109, 126;
+  --accent-hi-rgb:  9, 88, 102;
+  --accent-dim-rgb: 6, 61, 71;
   --glacier-rgb:    15, 118, 110;
   --sprout-rgb:     21, 128, 61;
   --gold:           var(--nature);

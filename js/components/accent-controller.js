@@ -15,15 +15,15 @@
   'use strict';
 
   const STORAGE_KEY = 'accent-color';
-  const DEFAULT_HEX = '#10b981';
+  const DEFAULT_HEX = '#77dcee';
 
   const PRESETS = [
-    { id: 'emerald', name: 'Emerald', hex: '#10b981' },
-    { id: 'obsidian', name: 'Black',  hex: '#111827' },
-    { id: 'cyan',    name: 'Cyan',    hex: '#06b6d4' },
-    { id: 'cobalt',  name: 'Cobalt',  hex: '#3b82f6' },
-    { id: 'violet',  name: 'Violet',  hex: '#8b5cf6' },
-    { id: 'crimson', name: 'Crimson', hex: '#f43f5e' }
+    { id: 'cyan',     name: 'Ice Cyan', hex: '#77dcee' },
+    { id: 'emerald',  name: 'Emerald',  hex: '#10b981' },
+    { id: 'obsidian', name: 'Black',    hex: '#111827' },
+    { id: 'cobalt',   name: 'Cobalt',   hex: '#3b82f6' },
+    { id: 'violet',   name: 'Violet',   hex: '#8b5cf6' },
+    { id: 'crimson',  name: 'Crimson',  hex: '#f43f5e' }
   ];
 
   function normalizeHex(hex) {
