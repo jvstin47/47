@@ -57,11 +57,11 @@
   --font-serif:   'Libre Baskerville', Georgia, serif;
   --font-mono:    'IBM Plex Mono', monospace;
 
-  /* Layout */
-  --section-gap: 120px;
+  /* Layout & Balanced Rhythm */
+  --section-gap: 88px;
   --radius:       2px;
   --nav-h:        58px;
-  --max-w:        980px;
+  --max-w:        1040px;
   --pad-x:        36px;
 }
 
@@ -777,27 +777,27 @@ select {
   color: var(--gold);
 }
 
-/* Wide Desktop Screens (1280px+) */
+/* Wide Desktop Screens (1280px+) — Optimal 65-75ch Measure */
 @media (min-width: 1280px) {
   :root {
-    --max-w: 1220px;
+    --max-w: 1160px;
     --pad-x: 48px;
-    --section-gap: 140px;
+    --section-gap: 96px;
   }
   .nav-inner {
-    max-width: 1320px;
+    max-width: 1240px;
   }
 }
 
 /* Ultra-Wide Monitors & Landscape Displays (1600px+) */
 @media (min-width: 1600px) {
   :root {
-    --max-w: 1420px;
+    --max-w: 1240px;
     --pad-x: 64px;
-    --section-gap: 160px;
+    --section-gap: 108px;
   }
   .nav-inner {
-    max-width: 1540px;
+    max-width: 1320px;
   }
   body {
     font-size: 15px;
@@ -807,16 +807,16 @@ select {
 /* 4K & Extreme Ultrawide Displays (2000px+) */
 @media (min-width: 2000px) {
   :root {
-    --max-w: 1680px;
+    --max-w: 1320px;
     --pad-x: 80px;
   }
   .nav-inner {
-    max-width: 1800px;
+    max-width: 1400px;
   }
 }
 
 @media (max-width: 1020px) {
-  :root { --section-gap: 80px; --pad-x: 20px; }
+  :root { --section-gap: 64px; --pad-x: 20px; }
   .nav-hamburger { display: block; }
   .nav-links {
     display: none;
@@ -2507,11 +2507,11 @@ body.light .deck-project-badge {
 
 .deck-project-metric {
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10.5px;
   font-weight: 600;
   color: var(--glacier);
   background: rgba(var(--glacier-rgb), 0.1);
-  padding: 1px 6px;
+  padding: 2px 7px;
   border-radius: 3px;
   border: 1px solid rgba(var(--glacier-rgb), 0.25);
 }
@@ -2524,7 +2524,7 @@ body.light .deck-project-metric {
 
 .deck-project-title {
   font-family: var(--font-serif);
-  font-size: 14.5px;
+  font-size: 16.5px;
   line-height: 1.35;
   color: var(--text);
   font-weight: 700;
@@ -2532,8 +2532,8 @@ body.light .deck-project-metric {
 }
 
 .deck-project-desc {
-  font-size: 12px;
-  line-height: 1.5;
+  font-size: 13px;
+  line-height: 1.55;
   color: var(--sub);
   margin: 0;
 }
@@ -2667,7 +2667,7 @@ body.light .deck-spec-grid {
 
 .deck-spec-key {
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 10px;
   color: #7da88f;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -2679,7 +2679,7 @@ body.light .deck-spec-key {
 
 .deck-spec-val {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11.5px;
   font-weight: 600;
   color: #f4fbf6;
 }
@@ -2692,15 +2692,15 @@ body.light .deck-spec-val {
 .deck-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 6px;
 }
 
 .deck-tag {
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 10px;
   color: #94a3b8;
   background: rgba(255, 255, 255, 0.04);
-  padding: 2px 7px;
+  padding: 3px 8px;
   border-radius: 3px;
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
@@ -2728,7 +2728,7 @@ body.light .deck-tag {
 
 .deck-posts-label {
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #7da88f;
