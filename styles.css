@@ -2971,8 +2971,8 @@ body.light .svg-frame svg {
 #out3 {
   animation: rotate16 3s ease-in-out infinite alternate;
   transform-origin: center;
-  stroke: #ff0;
-  filter: drop-shadow(0 0 8px rgba(255, 255, 0, 0.6));
+  stroke: var(--glacier);
+  filter: drop-shadow(0 0 8px rgba(var(--accent-rgb), 0.55));
 }
 
 body.light #out3 {
@@ -2987,15 +2987,23 @@ body.light #out3 {
 }
 
 #center1 {
-  fill: #ff0;
+  fill: var(--nature-hi);
   animation: rotate16 2s ease-in-out infinite alternate;
   transform-origin: center;
-  filter: drop-shadow(0 0 12px rgba(255, 255, 0, 0.8));
+  filter: drop-shadow(0 0 10px rgba(var(--accent-rgb), 0.7));
 }
 
 body.light #center1 {
   fill: var(--nature-dim);
   filter: drop-shadow(0 0 8px rgba(var(--accent-dim-rgb), 0.6));
+}
+
+.svg-frame svg [fill="#00FFFF"] {
+  fill: var(--nature) !important;
+}
+
+.svg-frame svg [stroke="#00FFFF"] {
+  stroke: var(--nature) !important;
 }
 
 body.light .svg-frame svg [fill="#00FFFF"] {
@@ -3041,8 +3049,8 @@ body.light .preloader-status-line {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #00ffff;
-  box-shadow: 0 0 10px #00ffff;
+  background: var(--nature);
+  box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.85);
   animation: pulse 1.4s infinite;
 }
 
@@ -3067,8 +3075,8 @@ body.light .preloader-progress-wrap {
 .preloader-bar {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, var(--nature), #00ffff, #ff0);
-  box-shadow: 0 0 12px #00ffff;
+  background: linear-gradient(90deg, var(--nature-dim), var(--nature), var(--glacier));
+  box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.75);
   transition: width 0.12s ease-out;
 }
 
