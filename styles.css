@@ -5029,3 +5029,51 @@ img, svg, canvas, video, iframe {
     grid-template-columns: 1fr;
   }
 }
+
+/* ──────────────────────────────────────────────────────────────
+   TOUCH & CURSOR ERGONOMICS (Coarse vs Fine Pointer)
+   ────────────────────────────────────────────────────────────── */
+.deck-car-btn,
+.deck-tab,
+.proj-chip,
+.filter-btn,
+.accent-swatch,
+.accent-reset-btn,
+.mobile-fab-btn {
+  touch-action: manipulation;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .deck-car-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .deck-tab {
+    min-height: 40px;
+  }
+
+  .proj-chip,
+  .filter-btn {
+    min-height: 36px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+
+  .accent-swatch {
+    width: 32px;
+    height: 32px;
+  }
+
+  .accent-reset-btn {
+    min-height: 34px;
+    padding: 6px 12px;
+  }
+
+  .photo-dot {
+    padding: 9px;
+    box-sizing: content-box;
+    background-clip: content-box;
+  }
+}
