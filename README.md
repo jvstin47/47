@@ -23,7 +23,7 @@ Built with **HTML5, CSS3, and modular Vanilla JavaScript**—featuring a dual-th
 | **01** | **[Captain Lakshmi: Invicta](https://capt-lakshmi.vercel.app)** | Web Design · Visual Storytelling · Canvas 2D | [Live Demo ↗](https://capt-lakshmi.vercel.app) · [GitHub](https://github.com/jvstin47/Captain-Lakshmi-Invicta) |
 | **02** | **[AFTERLIGHT — Apollo 12 Archive](https://afterlight-rouge.vercel.app/)** | UI/UX Direction · Three.js · NASA Archives | [Live 3D Archive ↗](https://afterlight-rouge.vercel.app/) · [GitHub](https://github.com/jvstin47/AfterLight) |
 | **03** | **[CRT Modular Lock](https://crt-chinese-reminder-theorem.vercel.app)** | Interactive Web · UI Mechanics | [Live App ↗](https://crt-chinese-reminder-theorem.vercel.app) · [GitHub](https://github.com/jvstin47/CRT--Chinese-Reminder-Theorem) |
-| **04** | **[AroggyaGram-3](https://github.com/jvstin47/AroggyaGram-3)** | Hackathon Prototype · **1st Place ACM Vibefest 2026** | [GitHub](https://github.com/jvstin47/AroggyaGram-3) |
+| **04** | **[AroggyaGram-3](https://aroggyagram-3.vercel.app)** | Android App &amp; Pitch Demo · **1st Place ACM Vibefest 2026** | [Live Demo ↗](https://aroggyagram-3.vercel.app) · [GitHub](https://github.com/jvstin47/AroggyaGram-3) |
 | **05** | **[Phoenix X — SAR Drone Concept](https://phoenix-sar-uav.vercel.app)** | Systems Concept · Web Cockpit UI · **YIP 9.0 Preliminary Winner (K-DISC) & SIH 2026** | [Cockpit Demo ↗](https://phoenix-sar-uav.vercel.app) · [GitHub](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV) |
 
 *(Additional prototypes and case studies are documented in [`projects.html`](projects.html).)*
