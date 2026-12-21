@@ -225,22 +225,22 @@
 
         <!-- Tabs -->
         <div class="deck-tabs" role="tablist" aria-label="Core Focus Areas">
-          <button class="deck-tab active" data-tab="sim" role="tab" aria-selected="true">
+          <button class="deck-tab active" data-tab="sys" role="tab" aria-selected="true">
             <span class="deck-tab-index">01</span>
+            <span class="deck-tab-name">Experience</span>
+          </button>
+          <button class="deck-tab" data-tab="sim" role="tab" aria-selected="false">
+            <span class="deck-tab-index">02</span>
             <span class="deck-tab-name">Web &amp; UI</span>
           </button>
           <button class="deck-tab" data-tab="ai" role="tab" aria-selected="false">
-            <span class="deck-tab-index">02</span>
-            <span class="deck-tab-name">Design &amp; Video</span>
-          </button>
-          <button class="deck-tab" data-tab="sys" role="tab" aria-selected="false">
             <span class="deck-tab-index">03</span>
-            <span class="deck-tab-name">Experience</span>
+            <span class="deck-tab-name">Design &amp; Video</span>
           </button>
         </div>
 
-        <!-- Tab 1: Web & UI -->
-        <div class="deck-panel active" id="deck-panel-sim" role="tabpanel">
+        <!-- Tab 2: Web & UI -->
+        <div class="deck-panel" id="deck-panel-sim" role="tabpanel" style="display:none;">
           <div class="deck-project-meta">
             <span class="deck-project-badge">FRONTEND &amp; LAYOUT</span>
             <span class="deck-project-metric">HTML · CSS · JS</span>
@@ -319,8 +319,8 @@
           </a>
         </div>
 
-        <!-- Tab 3: Experience -->
-        <div class="deck-panel" id="deck-panel-sys" role="tabpanel" style="display:none;">
+        <!-- Tab 1: Experience -->
+        <div class="deck-panel active" id="deck-panel-sys" role="tabpanel">
           <div class="deck-project-meta">
             <span class="deck-project-badge">WORK &amp; WORKSHOPS</span>
             <span class="deck-project-metric">2026 HIGHLIGHTS</span>
