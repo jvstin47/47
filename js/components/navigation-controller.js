@@ -170,10 +170,13 @@
 
       if (!dock || !toggle) return;
 
-      toggle.addEventListener('click', (e) => {
-        e.stopPropagation();
-        setOpen();
-      });
+      // Avoid double-toggling if an inline onclick="toggleMobileDock(event)" is present
+      if (!toggle.hasAttribute('onclick')) {
+        toggle.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setOpen();
+        });
+      }
 
       toggle.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
