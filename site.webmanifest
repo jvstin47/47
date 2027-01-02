@@ -13,7 +13,7 @@
     {"name": "Projects", "short_name": "Projects", "url": "/47/projects.html"},
     {"name": "Ideas Lab", "short_name": "Ideas", "url": "/47/ideas-lab.html"}
   ],
-  "theme_color": "#07130b",
-  "background_color": "#07130b",
+  "theme_color": "#0b1220",
+  "background_color": "#0b1220",
   "display": "standalone"
 }
