@@ -169,7 +169,7 @@
 
   const FILE_CONTENTS = {
     'bio.txt': 'Justin Joe Mathew — Systems Builder & Software Engineer.\nCurrently in 2nd Year B.Tech CSE (Class of 2029) @ Amal Jyothi College of Engineering, Kerala.\nFocus: Autonomous edge AI micro-UAVs (SIH 26177), spatial camera tracking (SIH 26169), vectorized race simulation, and offline mobile platforms.\nGitHub: https://github.com/jvstin47 | Email: jvstin47@gmail.com',
-    'resume.pdf': 'Latest 2026 Engineering Resume available at Justin_Mathew_Resume.pdf\nDirect download: Justin_Mathew_Resume.pdf',
+    'resume.pdf': 'Latest 2027 Engineering Resume available at Justin_Mathew_Resume.pdf\nDirect download: Justin_Mathew_Resume.pdf',
     'f1_pit_telemetry.json': '{\n  "sim_runs": 10000,\n  "tyre_compounds": ["Soft", "Medium", "Hard"],\n  "solver": "Monte Carlo Multi-Stint Strategy",\n  "telemetry_stream": "FastF1 API v3.4"\n}',
     'sar_uav_telemetry.py': '# Phoenix X (SIH 26177) Edge AI & Telemetry Dispatch\ndef get_telemetry():\n    return {\n        "platform": "Qualcomm Robotics RB5 NPU + Pixhawk FC",\n        "vision_model": "ThermalNet YOLOv8 (<20ms latency)",\n        "mesh_link": "LoRa 915 MHz P2P (5km range)",\n        "cockpit": "https://phoenix-sar-uav.vercel.app"\n    }',
     'qualcomm_npu_bench.log': '[RB5 NPU] ThermalNet YOLOv8: 18.4ms/frame | LoRa 915MHz P2P: 5.2km range OK | Zero Cloud: Verified',

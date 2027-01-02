@@ -60,4 +60,4 @@ python3 -m http.server 8000
 
 ---
 
-*© 2026 Justin Joe Mathew · [MIT License](LICENSE)*
+*© 2027 Justin Joe Mathew · [MIT License](LICENSE)*
