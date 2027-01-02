@@ -25,8 +25,10 @@ Built with **HTML5, CSS3, and modular Vanilla JavaScript**, featuring a dual-the
 | **03** | **[CRT Modular Lock](https://crt-chinese-reminder-theorem.vercel.app)** | Interactive Web · UI Mechanics | [Live App ↗](https://crt-chinese-reminder-theorem.vercel.app) · [GitHub](https://github.com/jvstin47/CRT--Chinese-Reminder-Theorem) |
 | **04** | **[AroggyaGram-3](https://aroggyagram-3.vercel.app)** | Android App & Pitch Demo · **1st Place ACM Vibefest 2026** | [Live Demo ↗](https://aroggyagram-3.vercel.app) · [GitHub](https://github.com/jvstin47/AroggyaGram-3) |
 | **05** | **[Phoenix-X: SAR Drone Concept](https://phoenix-sar-uav.vercel.app)** | Systems Concept · Web Cockpit UI · **YIP 9.0 Preliminary Winner (K-DISC) & SIH 2026** | [Cockpit Demo ↗](https://phoenix-sar-uav.vercel.app) · [GitHub](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV) |
+| **06** | **[AiTHRA 2026 Web Showcase](https://web-build-fest.vercel.app)** | Interactive Fest Website · 3D Shelf & Filterable Directory | [Live Site ↗](https://web-build-fest.vercel.app) |
+| **07** | **[F1 Monte Carlo Simulator](https://f1-monte-carlo-race-strategy-simula.vercel.app)** | Race Strategy & Tyre Degradation Simulation | [Live Demo ↗](https://f1-monte-carlo-race-strategy-simula.vercel.app) · [GitHub](https://github.com/jvstin47/f1-monte-carlo-race-strategy-simulator) |
 
-*(Additional prototypes and case studies are documented in [`projects.html`](projects.html).)*
+*(More live web studies linked in [`projects.html#live-sites`](projects.html): [The Ford GT 3D](https://the-ford-gt.vercel.app) · [Stream Auto Clipper](https://jvstin47.github.io/stream-auto-clipper/) · [Lewis Hamilton Concept](https://lewis-hamilton-portfolio-zeta.vercel.app) · [Passion Headphones](https://passion-headphones-framesequence-so.vercel.app) · [Interactive WebGL Fruits](https://interactive-webpage-fruits.vercel.app) · [3D Fruits Demo](https://3-d-webpage-design-fruits-demo.vercel.app).)*
 
 ---
 
